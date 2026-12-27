@@ -7,6 +7,10 @@ It gives AI agents the context needed to work on this codebase without re-readin
 
 A single-binary Go web application that monitors Linux VPS resources (CPU, RAM, Swap, Disk, Network) and includes an `ncdu`-powered Storage Analyzer. All web assets are embedded in the binary via `//go:embed`. Uses session auth + SQLite users when `--auth=true`; otherwise runs in public mode. No external services or runtime dependencies.
 
+## Where Webmona sells its apps
+
+The app has no page on webmona.com yet. Pages, prices, downloads and license keys of all Webmona apps are in the repository `webmonaz/webmona-saas`; read its `docs/APPS.md` before you plan a release or a price. Releases are built on the owner's Mac, without GitHub Actions, and nothing is published without the owner's yes.
+
 ## Build & run
 
 ```bash
